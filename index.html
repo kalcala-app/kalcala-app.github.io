@@ -3,39 +3,54 @@
 <head>
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'>
-<title>KalCala — household finances for Windows</title>
-<meta name='description' content='KalCala shows where your family&#x27;s money goes, in shekels and dollars, in English and Hebrew. Your records stay on your computer.'>
-<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b3fd8'/%3E%3Cpath d='M9 22V10h3v5l5-5h4l-6 6 6 6h-4l-5-5v5z' fill='%23fff'/%3E%3C/svg%3E">
+<title>KalCala: household accounts for Windows, kept on your computer</title>
+<meta name='description' content='KalCala keeps your household accounts in shekels and dollars, with Hebrew dates, in English or Hebrew. Everything stays on your own computer.'>
+<meta name='color-scheme' content='light dark'>
+<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2313624F'/%3E%3Cpath d='M8 9h16M8 15h16M8 21h16' stroke='%23CFDCE8' stroke-width='1.6'/%3E%3Cpath d='M12 5v22' stroke='%23E58585' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel='preload' href='/assets/fonts/frl-latin-700.woff2' as='font' type='font/woff2' crossorigin>
 <link rel='stylesheet' href='/assets/site.css'>
 <link rel='canonical' href='https://kalcala-app.github.io/'>
+<link rel="alternate" hreflang="en" href="https://kalcala-app.github.io/">
+<link rel="alternate" hreflang="he" href="https://kalcala-app.github.io/he/">
 </head>
 <body>
-<header class='top'><div class='wrap'><a class='brand' href='/'><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b3fd8'/%3E%3Cpath d='M9 22V10h3v5l5-5h4l-6 6 6 6h-4l-5-5v5z' fill='%23fff'/%3E%3C/svg%3E" alt=''>KalCala</a><nav><a href="/" aria-current="page">Home</a><a href="/install/">Install</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/he/">עברית</a></nav></div></header>
-<main><div class='wrap'>
-<span class="badge">Invitation-only beta · Microsoft Store</span>
-<h1>Household finances for Windows, kept on your own computer</h1>
-<p class="lead">KalCala shows where your family's money goes, in shekels and dollars, in English and Hebrew. Your records
-stay on your computer, encrypted. No account, no cloud, no ads.</p>
-<div class="row"><a class="btn" href="/install/">How to install</a><a class="btn alt" href="/privacy/">Privacy policy</a></div>
-<div class="grid">
-<div class="card"><h3>Private by design</h3><p>Everything stays on your computer. KalCala has no accounts and no cloud
-storage of its own, and the publisher never receives your records.</p></div>
-<div class="card"><h3>Shekels and dollars</h3><p>Every amount in ₪ and $, with daily exchange rates, so a family with income
-or costs in both currencies sees one true picture.</p></div>
-<div class="card"><h3>English and עברית</h3><p>The whole app in either language, Hebrew dates beside the regular ones, and
-categories that fit a Jewish household.</p></div>
-<div class="card"><h3>Your bank and card files</h3><p>Import the CSV, Excel or PDF statements your bank and card company
-give you. Connecting a US bank through SimpleFIN is optional.</p></div>
-<div class="card"><h3>Budgets that make sense</h3><p>Spending by category and by person, recurring bills, what is still to pay
-this month and how much is safe to spend until payday.</p></div>
-<div class="card"><h3>Filtered internet</h3><p>Designed for connections such as NetFree: it needs no special settings, checks
-every secure connection, and keeps working if an optional service is blocked.</p></div>
+<a class='skip' href='#main'>Skip to the content</a>
+<header class='top'><div class='wrap'><a class='brand' href='/'><b>KalCala</b><span lang='he'>קלכלה</span></a><nav aria-label='Site'><a href="/install/">Install</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a class="lang" href="/he/" lang="he" hreflang="he">עברית</a></nav></div></header>
+<main id='main'><div class='wrap'>
+<div class="hero"><div>
+<h1>Know where the family's money goes</h1>
+<p class="lead">KalCala keeps your household accounts in shekels and dollars, with Hebrew dates, in English or Hebrew. Everything stays on your own computer.</p>
+<div class="actions"><a class="btn" href="/install/">How to join and install</a><a class="btn quiet" href="/privacy/">Privacy policy</a></div>
+<p class="note">An invitation-only beta for Windows 10 and Windows 11, from the Microsoft Store. Free while it's in beta.</p>
 </div>
+<figure class="ledger"><figcaption id="lg">An example month in KalCala</figcaption><table aria-labelledby="lg"><thead><tr><th scope="col">Date</th><th scope="col">Item</th><th scope="col" class="n">₪</th><th scope="col" class="n usd">$</th></tr></thead><tbody><tr><td class="d"><span lang="he">כ״א כסלו</span><small lang="en">Dec 1</small></td><td>Salary</td><td class="n in"><bdi dir="ltr">14,200.00</bdi></td><td class="n usd in"><bdi dir="ltr">3,890.41</bdi></td></tr><tr><td class="d"><span lang="he">כ״ג כסלו</span><small lang="en">Dec 3</small></td><td>Arnona (city tax)</td><td class="n"><bdi dir="ltr">−612.00</bdi></td><td class="n usd"><bdi dir="ltr">−167.67</bdi></td></tr><tr><td class="d"><span lang="he">כ״ז כסלו</span><small lang="en">Dec 7</small></td><td>Chanukah candles and gifts</td><td class="n"><bdi dir="ltr">−286.40</bdi></td><td class="n usd"><bdi dir="ltr">−78.47</bdi></td></tr><tr><td class="d"><span lang="he">ל׳ כסלו</span><small lang="en">Dec 10</small></td><td>Talmud Torah tuition</td><td class="n"><bdi dir="ltr">−1,450.00</bdi></td><td class="n usd"><bdi dir="ltr">−397.26</bdi></td></tr><tr><td class="d"><span lang="he">ג׳ טבת</span><small lang="en">Dec 13</small></td><td>Rami Levy, groceries</td><td class="n"><bdi dir="ltr">−412.60</bdi></td><td class="n usd"><bdi dir="ltr">−113.04</bdi></td></tr></tbody><tfoot><tr><th scope="row" colspan="2">Safe to spend until payday</th><td class="n"><bdi dir="ltr">1,240.00</bdi></td><td class="n usd"><bdi dir="ltr">339.73</bdi></td></tr></tfoot></table></figure>
+</div>
+
+<h2>What KalCala does</h2>
+<ul class="does">
+<li><h3>One true picture in two currencies</h3><p>Every amount in ₪ and $, with the exchange rate of each day, for families with income or costs in both.</p></li>
+<li><h3>Hebrew dates and Jewish categories</h3><p>The Hebrew date beside the regular one, and categories that fit a Jewish home, such as Maaser, Tzedaka, Yeshiva, Simcha and Gmach.</p></li>
+<li><h3>Your bank and card files</h3><p>Import the CSV, Excel or PDF statements your bank and card company give you, or type entries in. Connecting a US bank through SimpleFIN is optional.</p></li>
+<li><h3>Budgets that make sense</h3><p>Spending by category and by person, regular bills, what is still to pay this month, and how much is safe to spend until payday.</p></li>
+<li><h3>English and Hebrew</h3><p>The whole program in either language, including its menus, reports and help.</p></li>
+<li><h3>Backups you can trust</h3><p>A daily encrypted backup on your computer. With your backup passphrase it opens on a new computer too.</p></li>
+</ul>
+
+<div class="band">
+<h2>Your records stay on your computer</h2>
+<p>KalCala has no accounts, no cloud storage and no advertising. The publisher never receives your records. Your records are kept encrypted, and nothing is sent to the internet until you agree. The <a href="/privacy/">privacy policy</a> lists every service KalCala can contact and exactly what it sends.</p>
+</div>
+
+<h2>Made for filtered internet</h2>
+<p>KalCala works with NetFree and similar filters without changing your filter settings. It checks every secure connection and never turns that checking off. If an optional service is blocked, KalCala keeps working and says so in plain words. <a href="/support/#netfree">More about NetFree</a></p>
+
 <h2>Join the beta</h2>
-<p>KalCala is in an invitation-only test. To join, write to <span class="mono">Elliot@medrockproperties.com</span> with the e-mail address of the Microsoft account you use in
-the Microsoft Store. You'll get a reply once you've been added, then follow the <a href="/install/">install steps</a>.</p>
-<p class="mut">Needs Windows 10 (version 2004 or newer) or Windows 11. Free during the beta.</p>
+<ol class="steps">
+<li>Write to us with the e-mail address of the Microsoft account you use in the Microsoft Store.<p class="mail"><a href="mailto:Elliot@medrockproperties.com">Elliot@medrockproperties.com</a><button class="copy" type="button" data-copy="Elliot@medrockproperties.com" data-done="Copied" aria-live="polite">Copy address</button></p></li>
+<li>Wait for our reply that you've been added to the testers.</li>
+<li>Install KalCala from the Microsoft Store: <a href="/install/">the install steps</a> take a few minutes.</li>
+</ol>
 </div></main>
-<footer><div class='wrap'><span>© 2026 MedRock Properties LLC, publisher of KalCala</span><a href='/privacy/'>Privacy policy</a><a href='/support/'>Support</a><span>No cookies, no tracking.</span></div></footer>
-</body>
+<footer class='site'><div class='wrap'><span class='pub'>KalCala is published by MedRock Properties LLC</span><a href='/privacy/'>Privacy policy</a><a href='/support/'>Support</a><span>This site sets no cookies and has no tracking.</span></div></footer>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var done=function(){b.textContent=b.getAttribute('data-done')};if(navigator.clipboard){navigator.clipboard.writeText(b.getAttribute('data-copy')).then(done,function(){})}});</script></body>
 </html>

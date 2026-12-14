@@ -1,0 +1,28 @@
+:root{--bg:#fbfbfe;--fg:#14171f;--mut:#5b6170;--line:#e3e5ec;--acc:#3b3fd8;--acc2:#2d31b8;--panel:#f1f2fd;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#10121a;--fg:#e9eaf0;--mut:#a3a8b8;--line:#2a2e3b;--acc:#9a9dff;--acc2:#b9bbff;--panel:#1a1d2b;--card:#161925;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Hebrew",Arial,sans-serif}
+a{color:var(--acc)}a:hover{color:var(--acc2)}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}
+.brand img{width:30px;height:30px}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin-inline-start:auto;font-size:15px}
+nav a{color:var(--mut);text-decoration:none}nav a[aria-current]{color:var(--fg);font-weight:600}nav a:hover{color:var(--acc)}
+main{padding-block:40px 64px}
+h1{font-size:clamp(30px,4.6vw,44px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h2{font-size:24px;margin:40px 0 10px}h3{font-size:18px;margin:22px 0 6px}
+.lead{font-size:20px;color:var(--mut);max-width:44rem;margin:0 0 26px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:11px 20px;border-radius:9px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--acc2);color:#fff}.btn.alt{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card h3{margin-top:0}.panel{background:var(--panel);border-radius:12px;padding:18px 22px;margin:22px 0}
+.mut{color:var(--mut)}ol li,ul li{margin:6px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-top:1px solid var(--line);padding:10px 8px;text-align:start;vertical-align:top}
+.tablebox{overflow-x:auto}code,.mono{font-family:Consolas,ui-monospace,monospace;font-size:15px;word-break:break-all}
+footer{border-top:1px solid var(--line);padding-block:22px;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);background:var(--panel);border-radius:999px;padding:3px 10px;margin-bottom:12px}

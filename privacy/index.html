@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KalCala Privacy Policy</title>
+<meta name="description" content="How the KalCala household-finance app for Windows handles your information. Published by MedRock Properties LLC.">
+<link rel="canonical" href="https://kalcala-app.github.io/privacy/">
+<style>
+/* VOICE work: a document to read, plain and exact
+   IDEA a published app privacy notice: summary first, then what leaves the computer, host by host
+   PICTURE one table of every internet service: default, what is sent, where
+   COLOUR white ground, ink #14171f, one sober indigo #3b3fd8 (KalCala's own), pale indigo panel
+   TYPE Inter throughout, weights for hierarchy
+   LAYOUT single 720px reading column; tables scroll inside themselves on phones */
+:root{--bg:#ffffff;--ink:#14171f;--mut:#5b6170;--line:#e3e5ec;--acc:#3b3fd8;--panel:#f1f2fd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11131a;--ink:#e9eaf0;--mut:#a3a8b8;--line:#2a2e3b;--acc:#9a9dff;--panel:#1a1d2b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11131a;--ink:#e9eaf0;--mut:#a3a8b8;--line:#2a2e3b;--acc:#9a9dff;--panel:#1a1d2b;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding-block:clamp(28px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h2{font-size:20px;line-height:1.25;margin:40px 0 8px;text-wrap:balance}
+p,li{max-width:68ch}
+.meta{color:var(--mut);margin:0 0 28px}
+.sum{background:var(--panel);border-radius:12px;padding:20px 22px;margin:0 0 8px}
+.sum p{margin:0;font-size:17px}
+.sum strong{color:var(--acc)}
+ul{padding-left:20px}
+li{margin:4px 0}
+.scroll{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-top:1px solid var(--line)}
+thead th{border-top:0;font-weight:600;color:var(--mut);font-size:13px}
+td:first-child{font-weight:600}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap;border:1px solid var(--line)}
+code{font-size:13px;overflow-wrap:anywhere}
+a{color:var(--acc)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<div style="max-width:760px;margin:0 auto;padding:14px max(5vw,16px) 0;font:15px system-ui,'Segoe UI',sans-serif"><a href="/" style="color:inherit;text-decoration:none;font-weight:700">KalCala</a> · <a href="/support/">Support</a> · <a href="/he/">עברית</a></div>
+<main class="wrap">
+  <h1>KalCala privacy policy</h1>
+  <p class="meta">KalCala for Windows (invitation-only beta), from the Microsoft Store · Publisher: MedRock Properties LLC · Effective December 13, 2026 (version 1.3.8)</p>
+
+  <div class="sum"><p><strong>Your financial records stay on your computer, and only where Windows encrypts them.</strong> KalCala has no accounts, no cloud storage of its own, no analytics and no advertising. The publisher never receives your records. KalCala asks for your agreement before it stores any information you enter, and nothing is sent to the internet until you have answered. Connecting a bank or card is optional and read-only; an independent service you connect, such as SimpleFIN, handles and may keep your financial information under its own privacy policy.</p></div>
+
+  <h2>Your agreement</h2>
+  <p>The first time KalCala opens, it explains what it stores and where, and asks you to agree before you can enter your own information. It also tells you that KalCala keeps your own records only where Windows encrypts them. On the same screen you choose whether to fetch exchange rates; that box starts unticked. Until you agree, KalCala shows only that screen, saves nothing you type, and makes no internet connection. Next you choose: start your own records (then connect a bank or card, or import statements), or explore a made-up demonstration household. The demonstration is kept in a separate file and never mixes with your own records.</p>
+
+  <h2>What KalCala stores, and how it is protected</h2>
+  <p>KalCala stores the financial information you enter, import or bring in from a connected account: accounts, balances, purchases and other transactions, amounts, categories, budgets, savings goals, debts, notes, receipts and the names of household members you add. It uses this only to show your finances back to you.</p>
+  <ul>
+    <li><b>The live database, attachments, receipts, temporary files and safety copies</b> are kept in the folder <code>KalCala Beta</code> in your Windows user folder. In every edition of Windows, other standard Windows users of the computer can't open that folder; its administrators can.</li>
+    <li><b>Encryption is required for your own records.</b> KalCala lets you enter, import or connect your own records only once it has confirmed that Windows encrypts them:
+      <ul>
+        <li>On Windows Pro, Enterprise and Education, KalCala switches on Windows file encryption for its folder, so only your Windows account can open it, even from a disk taken out of the computer. Device encryption or BitLocker on the drive also counts.</li>
+        <li>Windows Home can't encrypt single folders, so there the drive must be encrypted with Device encryption (or BitLocker). Many recent computers have it on once you sign in to Windows with a Microsoft account.</li>
+        <li>If neither is in place, KalCala shows three short steps to turn on Device encryption in Windows Settings. It checks again by itself (every few seconds while that page is open, and every ten minutes otherwise) and opens fully as soon as encryption is on, without reinstalling. Meanwhile you can explore the made-up demonstration household, with bank connections, imports, restores and attachments closed. Some computers can't use Device encryption or BitLocker; on those, this beta offers only the demonstration.</li>
+        <li>If encryption is later turned off or can no longer be confirmed, KalCala never deletes or changes the records already there. It stops saving new information, and pauses bank syncing, until encryption is back. (Turning encryption off in Windows decrypts the drive, including KalCala's records, until you turn it on again.)</li>
+        <li>Settings › Privacy always says which protection is in place on your computer.</li>
+      </ul></li>
+    <li><b>Automatic backups</b> (daily, kept for up to 14 days, then weekly and monthly) and backups you save are encrypted with AES-256-GCM. The key is kept in Windows Credential Manager under your Windows account, not in the database. You can add a passphrase and a recovery code so a backup can be opened on another computer.</li>
+    <li><b>Safety copies:</b> before a few one-time operations (opening the Tax Center for the first time, restoring a backup) KalCala makes a copy of the database so the operation can be undone. Within about ten minutes it encrypts that copy the same way as the backups and removes the unencrypted one.</li>
+    <li><b>Connection sign-in details</b> (such as SimpleFIN's access link) and the backup key are kept in Windows Credential Manager under your Windows account, never in the database or in backups.</li>
+    <li><b>Exports</b> (for example a CSV of transactions) are ordinary files saved to your Downloads folder. KalCala doesn't encrypt them itself; they are protected only as far as the drive is encrypted.</li>
+    <li><b>Imported statements:</b> a file you import is read on this computer. Its preview is kept in memory for up to an hour and never written to disk; only the transactions you choose to import are stored.</li>
+    <li><b>KalCala's window</b> talks to KalCala only on this computer (127.0.0.1). It opens only with a key kept in a folder that other standard Windows users can't read, so another Windows user on this computer, or a program without that key, gets nothing from it. KalCala does not accept connections from other devices in this beta.</li>
+  </ul>
+
+  <h2>Deleted records, History and backups</h2>
+  <p>Deleting a record removes it from KalCala's screens and totals at once, but copies can remain for a while, all on this computer:</p>
+  <ul>
+    <li><b>History and Undo:</b> Settings › History keeps the details of changes and deletions so they can be undone, for up to 400 days (fewer if there are more than 60,000 later changes). There is no separate button to clear History in this beta.</li>
+    <li><b>Backups:</b> automatic backups keep copies of the records as they were: up to 14 daily, 8 weekly and 12 monthly backups, so a deleted record can stay in them for about a year. Backups you save yourself, and exports, stay until you delete them. Backups are encrypted (see above).</li>
+    <li><b>Re-import guard:</b> when you delete a transaction that came from a bank or statement, KalCala keeps a short reference to it (the bank's transaction number, or a one-way fingerprint) so the same transaction isn't brought in again. The reference contains no amount, description or date in readable form.</li>
+    <li><b>Connected services:</b> a service such as SimpleFIN may keep its own copy under its own policy (see below).</li>
+  </ul>
+  <p>To remove everything at once, follow <a href="#remove">Uninstalling and removing your data</a>.</p>
+
+  <h2>Information about other people</h2>
+  <p>A household's finances involve other people. You can list the people at home (name, an optional Hebrew name, adult or child, birth year and a note) in Settings › Household, name card holders, and write people's names in notes; transactions brought in from your accounts can also contain other people's names, for example someone you paid.</p>
+  <ul>
+    <li>Add only information about others that you are entitled to use, for example with their permission, or as a child's parent or guardian. KalCala needs no more than a first name and a birth year to work out cost per person.</li>
+    <li>KalCala uses this information only to show the household's finances back to you. It is stored with your own records, under the same encryption, and is never sent to the publisher or to any outside service.</li>
+    <li>If someone asks you to remove their information, you can edit or remove them in Settings › Household and change or delete the notes and records that mention them. Copies remain in History and backups as described above.</li>
+  </ul>
+
+  <h2>Connecting your bank or credit card (optional)</h2>
+  <p>You can let KalCala bring in transactions and balances by itself. Connections are read-only: KalCala never moves money or changes anything at your bank. You can disconnect at any time in Connections; KalCala then deletes the sign-in details it kept, and the transactions already brought in stay unless you delete them.</p>
+  <ul>
+    <li><b>US accounts, through SimpleFIN.</b> SimpleFIN Bridge is an independent service you sign up for and pay yourself ($1.50 a month or $15 a year, plus tax). It collects your accounts and hands them to the apps you choose. KalCala receives your accounts, balances and transactions from SimpleFIN and keeps its access link in Windows Credential Manager under your Windows account. KalCala's publisher receives nothing.
+      <ul>
+        <li>SimpleFIN and the providers it uses process and may keep your financial information under their own policies. According to <a href="https://beta-bridge.simplefin.org/info/privacy">SimpleFIN's privacy policy</a>, your bank sign-in details go to MX Technologies, which connects to banks for SimpleFIN, and MX keeps your accounts and transactions so they can keep being requested; after you delete a connection or your SimpleFIN account, MX removes that data within two weeks.</li>
+        <li><b>To revoke SimpleFIN access completely:</b> (1) in KalCala, open Connections and choose Disconnect: KalCala deletes the access link from Windows Credential Manager and stops contacting SimpleFIN; (2) in your SimpleFIN Bridge account, under Apps, disable or delete the access you gave KalCala, so the access link no longer works anywhere; (3) if you no longer want SimpleFIN to reach your bank, delete the bank connection there; (4) to stop using SimpleFIN entirely, cancel your subscription and delete your SimpleFIN account, or ask SimpleFIN to delete your information as its privacy policy describes. Transactions already in KalCala stay until you delete them there.</li>
+      </ul></li>
+    <li><b>Israeli banks and credit cards.</b> KalCala includes a connector for Israeli banks and card companies, but it is <b>switched off in this beta</b>: it can be switched on only for controlled testing, bank by bank, and KalCala shows it only when it is on. When it is on and you connect a bank, KalCala uses your username and password (and any identity number or card digits that bank asks for) to sign in to that bank's own website from your computer, in a browser window on your screen, and reads your accounts, balances and transactions. Your sign-in details are kept only in Windows Credential Manager under your Windows account and are sent only to that bank's website. Some banks' terms of use may not allow automatic sign-ins by other software.</li>
+  </ul>
+
+  <h2>What may be sent over the internet</h2>
+  <p>Only the services below can contact the internet. The beta blocks every other internet address for KalCala's own requests. All of them use encrypted HTTPS connections.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Service</th><th>Starts</th><th>What is sent</th><th>Sent to</th></tr></thead>
+    <tbody>
+      <tr><td>Exchange rates</td><td><span class="pill">Only if you tick it</span></td><td>Dates and the currency pair USD/ILS. No amounts, accounts, names or descriptions.</td><td><code>api.frankfurter.dev</code>, <code>api.frankfurter.app</code>, <code>query1/query2.finance.yahoo.com</code>, <code>api.coinbase.com</code>, <code>open.er-api.com</code></td></tr>
+      <tr><td>SimpleFIN (US accounts)</td><td><span class="pill">Only if you connect it</span></td><td>KalCala's access link, to ask for your accounts and transactions. Nothing else about you.</td><td><code>bridge.simplefin.org</code>, <code>beta-bridge.simplefin.org</code></td></tr>
+      <tr><td>Israeli banks and card companies</td><td><span class="pill">Switched off in this beta</span></td><td>When switched on and connected: your sign-in details for that bank, typed into its own website from your computer.</td><td>Only the website of the bank or card company you connect</td></tr>
+      <tr><td>Translating receipt items</td><td><span class="pill">Off</span></td><td>Item names from your receipts (for example a Hebrew product name). Not the amounts, shop, date or your name. Turned on only after you agree on the Privacy page.</td><td><code>translate.googleapis.com</code> (Google)</td></tr>
+      <tr><td>Card pictures</td><td><span class="pill">Off</span></td><td>A request for the picture of each card type you have, so the card company can tell which of its cards you hold. No card numbers. Turned on only after you agree on the Privacy page.</td><td><code>ecm.capitalone.com</code>, <code>icm.aexp-static.com</code></td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Connection information:</b> as with any internet request, each provider can see your computer's internet (IP) address, the time of the request and standard technical details such as the kind of software making it. KalCala sends nothing else about you. Each provider handles this under its own privacy policy. With a service off, KalCala keeps working: you can type exchange rates yourself, import statements instead of connecting, items keep their original names, and cards show a plain picture.</p>
+
+  <h2>Third-party privacy policies</h2>
+  <p>These independent companies' own policies apply to what they receive. KalCala's publisher doesn't control them.</p>
+  <ul>
+    <li>SimpleFIN Bridge: <a href="https://beta-bridge.simplefin.org/info/privacy">beta-bridge.simplefin.org/info/privacy</a>; MX Technologies, its bank-connection provider: <a href="https://www.mx.com/privacy/">mx.com/privacy</a></li>
+    <li>Microsoft (Microsoft Store, Windows, Credential Manager, Device encryption): <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft Privacy Statement</a></li>
+    <li>Exchange rates: Frankfurter (<a href="https://frankfurter.dev/">frankfurter.dev</a>, which states that it doesn't collect or log personal data or IP addresses); Yahoo: <a href="https://legal.yahoo.com/us/en/yahoo/privacy/index.html">Yahoo Privacy Policy</a>; Coinbase: <a href="https://www.coinbase.com/legal/privacy">Coinbase Privacy Policy</a>; ExchangeRate-API: <a href="https://www.exchangerate-api.com/privacy">ExchangeRate-API terms and privacy policy</a></li>
+    <li>Translating receipt items: Google: <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li>Card pictures: Capital One: <a href="https://www.capitalone.com/privacy/online-privacy-policy/">Capital One Online Privacy Policy</a>; American Express: <a href="https://www.americanexpress.com/us/company/privacy-center/online-privacy-disclosures/">American Express Privacy Disclosures</a></li>
+    <li>Israeli banks and card companies (switched off in this beta): the privacy policy on the website of the bank or card company you connect.</li>
+  </ul>
+
+  <h2>Not in this beta</h2>
+  <p>Reading card companies' e-mails, other financial services, and phone or tablet access are not part of this beta and can't be turned on.</p>
+
+  <h2>What KalCala never does</h2>
+  <ul>
+    <li>No usage statistics, analytics, advertising, tracking or crash reports, to anyone.</li>
+    <li>Feedback is never sent by itself: the feedback page prepares a message for you to copy and send, containing only what you wrote, the KalCala page you were on, KalCala's version, the Windows version and the language.</li>
+    <li>No sale or sharing of your information. The publisher has no copy of it.</li>
+    <li>No checking a website for updates: updates come only through the Microsoft Store, and an update keeps your records and connections.</li>
+  </ul>
+
+  <h2>Microsoft Store</h2>
+  <p>Microsoft handles the download, installation and updates of KalCala and may collect information about that under the <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft Privacy Statement</a>. Beta testers are invited by the email address of their Microsoft account; the publisher uses that list only to give access to the beta.</p>
+
+  <h2>Your control over your information</h2>
+  <ul>
+    <li>See, change or delete any record in KalCala itself; Settings › History lists recent changes and can undo them.</li>
+    <li>Edit or remove the people at home in Settings › Household.</li>
+    <li>Turn each internet service on or off in Settings › Privacy, and connect or disconnect accounts in Connections.</li>
+    <li>Make or delete backups in Settings › Data &amp; backups.</li>
+  </ul>
+
+  <h2 id="remove">Uninstalling and removing your data</h2>
+  <p>Uninstalling KalCala removes the program. So that your records aren't lost by accident, Windows leaves the <code>KalCala Beta</code> folder (database, demonstration household and backups) and KalCala's entries in Windows Credential Manager (the backup key and any connection's sign-in details). To remove everything permanently, including History and automatic backups, delete the <code>KalCala Beta</code> folder from your Windows user folder (and any backups or exports you saved elsewhere), and in Credential Manager (Windows Credentials) remove the entries whose names begin with <code>KalCalaBeta</code>. Without that key, encrypted backups can be opened only with a passphrase or recovery code you set. If you used SimpleFIN, also revoke its access as described above.</p>
+
+  <h2>Children</h2>
+  <p>KalCala is meant for adults managing household finances and isn't directed at children under 13. It collects nothing from children; an adult may list a child at home (a name and birth year) as described under <i>Information about other people</i>.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>MedRock Properties LLC. Questions, problems or requests about your information: <b>Elliot@medrockproperties.com</b>. KalCala's publisher has no copy of your records, so please don't send account numbers, statements or passwords.</p>
+
+  <footer>KalCala · MedRock Properties LLC</footer>
+</main>
+</body>
+</html>

@@ -3,39 +3,54 @@
 <head>
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'>
-<title>קלכלה — ניהול כספי משק הבית ל-Windows</title>
-<meta name='description' content='קלכלה מראה לאן הולך הכסף של המשפחה, בשקלים ובדולרים, בעברית ובאנגלית. הרשומות נשארות על המחשב שלכם.'>
-<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b3fd8'/%3E%3Cpath d='M9 22V10h3v5l5-5h4l-6 6 6 6h-4l-5-5v5z' fill='%23fff'/%3E%3C/svg%3E">
+<title>קלכלה: חשבונות הבית ב-Windows, על המחשב שלכם</title>
+<meta name='description' content='קלכלה מנהלת את חשבונות הבית בשקלים ובדולרים, עם תאריך עברי, בעברית או באנגלית. הכול נשאר על המחשב שלכם.'>
+<meta name='color-scheme' content='light dark'>
+<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2313624F'/%3E%3Cpath d='M8 9h16M8 15h16M8 21h16' stroke='%23CFDCE8' stroke-width='1.6'/%3E%3Cpath d='M12 5v22' stroke='%23E58585' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel='preload' href='/assets/frl-hebrew-700.woff2' as='font' type='font/woff2' crossorigin>
 <link rel='stylesheet' href='/assets/site.css'>
 <link rel='canonical' href='https://kalcala-app.github.io/he/'>
+<link rel="alternate" hreflang="he" href="https://kalcala-app.github.io/he/">
+<link rel="alternate" hreflang="en" href="https://kalcala-app.github.io/">
 </head>
 <body>
-<header class='top'><div class='wrap'><a class='brand' href='/he/'><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b3fd8'/%3E%3Cpath d='M9 22V10h3v5l5-5h4l-6 6 6 6h-4l-5-5v5z' fill='%23fff'/%3E%3C/svg%3E" alt=''>KalCala</a><nav><a href="/he/" aria-current="page">בית</a><a href="/he/install/">התקנה</a><a href="/he/support/">תמיכה</a><a href="/privacy/">פרטיות (באנגלית)</a><a href="/">English</a></nav></div></header>
-<main><div class='wrap'>
-<span class="badge">בטא בהזמנה בלבד · חנות Microsoft</span>
-<h1>ניהול כספי משק הבית ב-Windows, על המחשב שלכם</h1>
-<p class="lead">קלכלה מראה לאן הולך הכסף של המשפחה, בשקלים ובדולרים, בעברית ובאנגלית. הרשומות נשארות על המחשב שלכם,
-מוצפנות. בלי חשבון, בלי ענן, בלי פרסומות.</p>
-<div class="row"><a class="btn" href="/he/install/">איך מתקינים</a><a class="btn alt" href="/privacy/">מדיניות פרטיות</a></div>
-<div class="grid">
-<div class="card"><h3>פרטיות מהיסוד</h3><p>הכול נשאר על המחשב שלכם. לקלכלה אין חשבונות משתמש ואין אחסון בענן, והמפרסם
-לעולם לא מקבל את הרשומות שלכם.</p></div>
-<div class="card"><h3>שקלים ודולרים</h3><p>כל סכום ב-₪ וב-$, עם שערי חליפין יומיים, כך שמשפחה עם הכנסות או הוצאות בשני
-המטבעות רואה תמונה אחת נכונה.</p></div>
-<div class="card"><h3>עברית ו-English</h3><p>כל התוכנה בכל אחת מהשפות, תאריך עברי לצד הלועזי, וקטגוריות שמתאימות למשק
-בית יהודי.</p></div>
-<div class="card"><h3>קבצי הבנק והאשראי</h3><p>ייבוא קבצי CSV, Excel או PDF שהבנק וחברת האשראי נותנים. חיבור לבנק בארה״ב
-דרך SimpleFIN הוא אופציונלי.</p></div>
-<div class="card"><h3>תקציב שמובן</h3><p>הוצאות לפי קטגוריה ולפי בן משפחה, חיובים קבועים, מה עוד נשאר לשלם החודש וכמה
-אפשר להוציא עד המשכורת.</p></div>
-<div class="card"><h3>אינטרנט מסונן</h3><p>מתוכננת לחיבורים כמו נטפרי: בלי הגדרות מיוחדות, בודקת כל חיבור מאובטח, וממשיכה
-לעבוד גם אם שירות אופציונלי חסום.</p></div>
+<a class='skip' href='#main'>דילוג לתוכן</a>
+<header class='top'><div class='wrap'><a class='brand' href='/he/'><b>KalCala</b><span lang='he'>קלכלה</span></a><nav aria-label='האתר'><a href="/he/install/">התקנה</a><a href="/he/support/">תמיכה</a><a href="/privacy/">פרטיות (באנגלית)</a><a class="lang" href="/" lang="en" hreflang="en">English</a></nav></div></header>
+<main id='main'><div class='wrap'>
+<div class="hero"><div>
+<h1>לדעת לאן הולך הכסף של המשפחה</h1>
+<p class="lead">קלכלה מנהלת את חשבונות הבית בשקלים ובדולרים, עם תאריך עברי, בעברית או באנגלית. הכול נשאר על המחשב שלכם.</p>
+<div class="actions"><a class="btn" href="/he/install/">איך מצטרפים ומתקינים</a><a class="btn quiet" href="/privacy/">מדיניות פרטיות</a></div>
+<p class="note">גרסת בטא בהזמנה בלבד ל-Windows 10 ול-Windows 11, מחנות Microsoft. חינם בזמן הבטא.</p>
 </div>
+<figure class="ledger"><figcaption id="lg">חודש לדוגמה בקלכלה</figcaption><table aria-labelledby="lg"><thead><tr><th scope="col">תאריך</th><th scope="col">פריט</th><th scope="col" class="n">₪</th><th scope="col" class="n usd">$</th></tr></thead><tbody><tr><td class="d"><span lang="he">כ״א כסלו</span><small lang="en">Dec 1</small></td><td>משכורת</td><td class="n in"><bdi dir="ltr">14,200.00</bdi></td><td class="n usd in"><bdi dir="ltr">3,890.41</bdi></td></tr><tr><td class="d"><span lang="he">כ״ג כסלו</span><small lang="en">Dec 3</small></td><td>ארנונה</td><td class="n"><bdi dir="ltr">−612.00</bdi></td><td class="n usd"><bdi dir="ltr">−167.67</bdi></td></tr><tr><td class="d"><span lang="he">כ״ז כסלו</span><small lang="en">Dec 7</small></td><td>נרות ומתנות לחנוכה</td><td class="n"><bdi dir="ltr">−286.40</bdi></td><td class="n usd"><bdi dir="ltr">−78.47</bdi></td></tr><tr><td class="d"><span lang="he">ל׳ כסלו</span><small lang="en">Dec 10</small></td><td>שכר לימוד תלמוד תורה</td><td class="n"><bdi dir="ltr">−1,450.00</bdi></td><td class="n usd"><bdi dir="ltr">−397.26</bdi></td></tr><tr><td class="d"><span lang="he">ג׳ טבת</span><small lang="en">Dec 13</small></td><td>רמי לוי, קניות</td><td class="n"><bdi dir="ltr">−412.60</bdi></td><td class="n usd"><bdi dir="ltr">−113.04</bdi></td></tr></tbody><tfoot><tr><th scope="row" colspan="2">אפשר להוציא עד המשכורת</th><td class="n"><bdi dir="ltr">1,240.00</bdi></td><td class="n usd"><bdi dir="ltr">339.73</bdi></td></tr></tfoot></table></figure>
+</div>
+
+<h2>מה קלכלה עושה</h2>
+<ul class="does">
+<li><h3>תמונה אחת נכונה בשני מטבעות</h3><p>כל סכום ב-₪ וב-$, לפי שער החליפין של כל יום, למשפחות עם הכנסות או הוצאות בשניהם.</p></li>
+<li><h3>תאריך עברי וקטגוריות של בית יהודי</h3><p>התאריך העברי לצד הלועזי, וקטגוריות שמתאימות לבית יהודי, כמו מעשרות, צדקה, ישיבה, שמחות וגמ״ח.</p></li>
+<li><h3>קבצי הבנק והאשראי</h3><p>ייבוא קבצי CSV, Excel או PDF שהבנק וחברת האשראי נותנים, או הקלדה ידנית. חיבור לבנק בארה״ב דרך SimpleFIN הוא אופציונלי.</p></li>
+<li><h3>תקציב שמובן</h3><p>הוצאות לפי קטגוריה ולפי בן משפחה, חיובים קבועים, מה עוד נשאר לשלם החודש, וכמה אפשר להוציא עד המשכורת.</p></li>
+<li><h3>עברית ואנגלית</h3><p>כל התוכנה בכל אחת מהשפות, כולל התפריטים, הדוחות והעזרה.</p></li>
+<li><h3>גיבויים שאפשר לסמוך עליהם</h3><p>גיבוי יומי מוצפן במחשב שלכם. עם סיסמת הגיבוי הוא נפתח גם במחשב חדש.</p></li>
+</ul>
+
+<div class="band">
+<h2>הרשומות נשארות על המחשב שלכם</h2>
+<p>לקלכלה אין חשבונות משתמש, אין אחסון בענן ואין פרסומות. המפרסם לעולם לא מקבל את הרשומות שלכם. הרשומות נשמרות מוצפנות, ושום דבר לא נשלח לאינטרנט עד שתסכימו. <a href="/privacy/">מדיניות הפרטיות</a> (באנגלית) מפרטת כל שירות שקלכלה יכולה לפנות אליו ובדיוק מה נשלח.</p>
+</div>
+
+<h2>מתאימה לאינטרנט מסונן</h2>
+<p>קלכלה עובדת עם נטפרי ומסננים דומים בלי לשנות את הגדרות הסינון. היא בודקת כל חיבור מאובטח ולעולם לא מכבה את הבדיקה. אם שירות אופציונלי חסום, קלכלה ממשיכה לעבוד ואומרת זאת במילים פשוטות. <a href="/he/support/#netfree">עוד על נטפרי</a></p>
+
 <h2>הצטרפות לבטא</h2>
-<p>קלכלה נמצאת בבדיקה בהזמנה בלבד. כדי להצטרף, כתבו אל <span class="mono">Elliot@medrockproperties.com</span> עם כתובת הדוא״ל של חשבון Microsoft שבו אתם משתמשים בחנות.
-תקבלו תשובה כשתתווספו, ואז עקבו אחרי <a href="/he/install/">שלבי ההתקנה</a>.</p>
-<p class="mut">דורשת Windows 10 (גרסה 2004 ומעלה) או Windows 11. חינם בזמן הבטא.</p>
+<ol class="steps">
+<li>כתבו לנו עם כתובת הדוא״ל של חשבון Microsoft שבו אתם משתמשים בחנות Microsoft.<p class="mail"><a href="mailto:Elliot@medrockproperties.com">Elliot@medrockproperties.com</a><button class="copy" type="button" data-copy="Elliot@medrockproperties.com" data-done="הועתק" aria-live="polite">העתקת הכתובת</button></p></li>
+<li>חכו לתשובה שלנו שהוספתם לבודקים.</li>
+<li>התקינו את קלכלה מחנות Microsoft: <a href="/he/install/">שלבי ההתקנה</a> לוקחים כמה דקות.</li>
+</ol>
 </div></main>
-<footer><div class='wrap'><span>© 2026 MedRock Properties LLC, המפרסמת של קלכלה</span><a href='/privacy/'>מדיניות פרטיות</a><a href='/he/support/'>תמיכה</a><span>בלי עוגיות ובלי מעקב.</span></div></footer>
-</body>
+<footer class='site'><div class='wrap'><span class='pub'>קלכלה מתפרסמת על ידי MedRock Properties LLC</span><a href='/privacy/'>מדיניות פרטיות</a><a href='/he/support/'>תמיכה</a><span>האתר לא שומר עוגיות ולא עוקב.</span></div></footer>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var done=function(){b.textContent=b.getAttribute('data-done')};if(navigator.clipboard){navigator.clipboard.writeText(b.getAttribute('data-copy')).then(done,function(){})}});</script></body>
 </html>
